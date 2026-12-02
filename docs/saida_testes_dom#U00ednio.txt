@@ -1,0 +1,184 @@
+TAP version 13
+# Subtest: Deteta crise explícita do cuidador
+ok 1 - Deteta crise explícita do cuidador
+  ---
+  duration_ms: 2.653004
+  type: 'test'
+  ...
+# Subtest: Deteta crise com acentos e espaços
+ok 2 - Deteta crise com acentos e espaços
+  ---
+  duration_ms: 0.612912
+  type: 'test'
+  ...
+# Subtest: Deteta dependente que não respira
+ok 3 - Deteta dependente que não respira
+  ---
+  duration_ms: 0.433177
+  type: 'test'
+  ...
+# Subtest: Deteta dependente inconsciente
+ok 4 - Deteta dependente inconsciente
+  ---
+  duration_ms: 0.241139
+  type: 'test'
+  ...
+# Subtest: Mensagem habitual não dispara falso alerta
+ok 5 - Mensagem habitual não dispara falso alerta
+  ---
+  duration_ms: 0.431585
+  type: 'test'
+  ...
+# Subtest: Mensagem com metáfora comum não é automaticamente crise
+ok 6 - Mensagem com metáfora comum não é automaticamente crise
+  ---
+  duration_ms: 0.32734
+  type: 'test'
+  ...
+# Subtest: Retira email antes de envio externo
+ok 7 - Retira email antes de envio externo
+  ---
+  duration_ms: 0.60631
+  type: 'test'
+  ...
+# Subtest: Retira telefone longo antes de envio externo
+ok 8 - Retira telefone longo antes de envio externo
+  ---
+  duration_ms: 0.297875
+  type: 'test'
+  ...
+# Subtest: Preserva números de apoio curtos
+ok 9 - Preserva números de apoio curtos
+  ---
+  duration_ms: 0.600088
+  type: 'test'
+  ...
+# Subtest: Bloqueia indicação explícita de doses
+ok 10 - Bloqueia indicação explícita de doses
+  ---
+  duration_ms: 1.932772
+  type: 'test'
+  ...
+# Subtest: Devolve contingência se conteúdo do modelo estiver vazio
+ok 11 - Devolve contingência se conteúdo do modelo estiver vazio
+  ---
+  duration_ms: 0.339192
+  type: 'test'
+  ...
+# Subtest: Respeita limite de 40 palavras em contexto intenso
+ok 12 - Respeita limite de 40 palavras em contexto intenso
+  ---
+  duration_ms: 0.424642
+  type: 'test'
+  ...
+# Subtest: Não trunca em contexto normal
+ok 13 - Não trunca em contexto normal
+  ---
+  duration_ms: 0.224629
+  type: 'test'
+  ...
+# Subtest: Aceita registo mínimo de humor e stress
+ok 14 - Aceita registo mínimo de humor e stress
+  ---
+  duration_ms: 0.189823
+  type: 'test'
+  ...
+# Subtest: Rejeita humor fora da escala
+ok 15 - Rejeita humor fora da escala
+  ---
+  duration_ms: 0.13939
+  type: 'test'
+  ...
+# Subtest: Rejeita stress decimal
+ok 16 - Rejeita stress decimal
+  ---
+  duration_ms: 0.094917
+  type: 'test'
+  ...
+# Subtest: Aceita bem-estar opcional
+ok 17 - Aceita bem-estar opcional
+  ---
+  duration_ms: 0.094406
+  type: 'test'
+  ...
+# Subtest: Rejeita etiqueta desconhecida
+ok 18 - Rejeita etiqueta desconhecida
+  ---
+  duration_ms: 0.126976
+  type: 'test'
+  ...
+# Subtest: Identifica 2 registos altos consecutivos
+ok 19 - Identifica 2 registos altos consecutivos
+  ---
+  duration_ms: 0.115776
+  type: 'test'
+  ...
+# Subtest: Não alerta com apenas 1 registo
+ok 20 - Não alerta com apenas 1 registo
+  ---
+  duration_ms: 0.081873
+  type: 'test'
+  ...
+# Subtest: Não alerta se o segundo registo for baixo
+ok 21 - Não alerta se o segundo registo for baixo
+  ---
+  duration_ms: 0.082534
+  type: 'test'
+  ...
+# Subtest: Não repete alerta no mesmo dia
+ok 22 - Não repete alerta no mesmo dia
+  ---
+  duration_ms: 0.083926
+  type: 'test'
+  ...
+# Subtest: Agrega linha temporal por dia
+ok 23 - Agrega linha temporal por dia
+  ---
+  duration_ms: 0.749256
+  type: 'test'
+  ...
+# Subtest: Agrupa por mês
+ok 24 - Agrupa por mês
+  ---
+  duration_ms: 0.131495
+  type: 'test'
+  ...
+# Subtest: Heatmap ordena piores células
+ok 25 - Heatmap ordena piores células
+  ---
+  duration_ms: 0.292506
+  type: 'test'
+  ...
+# Subtest: Catálogo de técnicas tem pelo menos 15
+ok 26 - Catálogo de técnicas tem pelo menos 15
+  ---
+  duration_ms: 0.083926
+  type: 'test'
+  ...
+# Subtest: Existem 3 ou mais técnicas de noite
+ok 27 - Existem 3 ou mais técnicas de noite
+  ---
+  duration_ms: 0.107921
+  type: 'test'
+  ...
+# Subtest: Cada técnica dura entre 1 e 3 minutos
+ok 28 - Cada técnica dura entre 1 e 3 minutos
+  ---
+  duration_ms: 0.220732
+  type: 'test'
+  ...
+# Subtest: Etiquetas incluem as causas apuradas
+ok 29 - Etiquetas incluem as causas apuradas
+  ---
+  duration_ms: 0.128149
+  type: 'test'
+  ...
+1..29
+# tests 29
+# suites 0
+# pass 29
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 169.253127

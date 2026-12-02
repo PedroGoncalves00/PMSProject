@@ -1,0 +1,40 @@
+# Credenciais e variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Dependências
+node_modules/
+
+# Compilação
+dist/
+build/
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Bases de dados e backups
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.backup
+pgdata/
+backups/
+
+# Dados privados
+exports/
+dados-reais/
+
+# Chaves privadas
+*.pem
+*.key
+*.p12
+
+# Configurações locais
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

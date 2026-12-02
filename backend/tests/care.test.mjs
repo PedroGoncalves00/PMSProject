@@ -1,0 +1,11 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {wellbeingAlerts} from '../src/domain/care.mjs';
+const rec=(source,pain,mood,day=2)=>({source,pain,mood,created_at:`2026-12-0${day}T12:00:00Z`});
+test('sem registos não há alertas',()=>assert.deepEqual(wellbeingAlerts([]),[]));
+test('bem-estar normal e dor baixa não geram alertas',()=>assert.deepEqual(wellbeingAlerts([rec('self',2,4)]),[]));
+test('dor elevada e humor baixo geram alertas distintos',()=>{const a=wellbeingAlerts([rec('self',8,2)]);assert.equal(a.length,2);assert.ok(a.every(x=>x.startsWith('Autorrelato:')));});
+test('observação não é confundida com autorrelato',()=>{const a=wellbeingAlerts([rec('caregiver',9,4),rec('self',1,5)]);assert.equal(a.length,1);assert.match(a[0],/^Observação do cuidador:/);});
+test('dor persistente só combina registos da mesma origem em dias distintos',()=>{assert.equal(wellbeingAlerts([rec('self',6,4),rec('self',7,4,1)]).length,1);assert.deepEqual(wellbeingAlerts([rec('self',6,4),rec('caregiver',7,4,1)]),[]);assert.deepEqual(wellbeingAlerts([rec('self',6,4),rec('self',7,4)]),[]);});
+test('valores desconhecidos não são tratados como dor ou humor baixo',()=>assert.deepEqual(wellbeingAlerts([rec('caregiver',null,null),rec('caregiver',null,4,1)]),[]));
+test('um registo antigo não gera alerta de dor elevada se o último melhorou',()=>assert.deepEqual(wellbeingAlerts([rec('self',2,4),rec('self',9,1,1)]),[]));
